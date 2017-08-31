@@ -1,4 +1,5 @@
 * [Zenhub](https://www.zenhub.com/) a git hub add on 
+* [git kraken](https://www.gitkraken.com/)  a desktop git GUI for linux/windeows/mac
 * [sketchboard](https://sketchboard.me)  a uml drawing
 * [draw io](www.draw.io) is a awesome online UML drawing tool. it's a Google doc addon as well.  
 * [Regex Cheat Sheet](http://www.rexegg.com/regex-quickstart.html)
