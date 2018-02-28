@@ -8,3 +8,4 @@
 * [Regex Golf](https://alf.nu/RegexGolf)
 
 * free websites and data hosting. [google cloud](https://cloud.google.com/free/)
+* [ideone](https://ideone.com/account/confirmemail/username/thefogbeast/hash/4a06714580b7e52939fd) online code snippets  
