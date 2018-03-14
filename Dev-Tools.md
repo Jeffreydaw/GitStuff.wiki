@@ -9,3 +9,9 @@
 
 * free websites and data hosting. [google cloud](https://cloud.google.com/free/)
 * [ideone](https://ideone.com/account/confirmemail/username/thefogbeast/hash/4a06714580b7e52939fd) online code snippets  
+* [vagrantup](https://www.vagrantup.com/) is a easy dev envirment set up using virtual machines 
+* [bitnami](https://bitnami.com/stacks) is a Virtual machine/container tool for quick setup of thins like phonegap
+* [docker](https://www.docker.com/) is a tool that creates containers (somewhat like a VM)
+* [cordova]() and [phonegap](https://phonegap.com/) are 2 tools used togther allow for crossplatform phone app development
+
+ 
